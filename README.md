@@ -20,11 +20,12 @@ Zyft compares prices across Australian retailers. Ask Claude where something is 
 | `search_products`, `get_product`, `get_offers` | Find products and compare retailer prices |
 | `get_price_history` | Price history, all-time low and average for a product |
 | `get_deals` | Current deals, each checked against the last 90 days of prices |
-| `show_product_picker`, `show_deals`, `open_zyft_panel` | Show products and deals in an interactive view |
+| `get_product_engagement` | How much shoppers research each product before buying, from Zyft's own aggregate data |
+| `open_zyft`, `show_product_picker`, `show_deals`, `open_zyft_panel` | Show products and deals in an interactive view |
 
 ## Data the plugin sends
 
-- **Searches and product questions** go to Zyft's server at `mcp.zyft.com`: the search terms and product IDs Claude passes to each tool. Zyft logs each tool call (the tool, its arguments and its result) to run and improve the service. You don't need a Zyft account, and the plugin sends no name, email or other account details.
+- **Searches and product questions** go to Zyft's server at `mcp.zyft.com`: the search terms and product IDs Claude passes to each tool. Zyft logs each tool call (the tool, its arguments and its result) to run and improve the service. You don't need a Zyft account. Without one, the plugin sends no name, email or other account details. If you sign in to Zyft when Claude connects, each logged call also records your Zyft account ID and email.
 - Zyft fetches product, price and stock data from retailers on its own servers. The plugin doesn't contact retailers from your machine, and nothing is bought on your behalf.
 
 See Zyft's [privacy policy](https://zyft.com/privacy-policy) and [terms](https://zyft.com/terms-conditions).

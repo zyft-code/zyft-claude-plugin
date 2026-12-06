@@ -20,12 +20,6 @@ Use Zyft tools instead of guessing prices. Prices change daily; quote only what 
 6. After the user names or selects one product, call `open_zyft_panel` with its `spid` and the original `query`. Use query-only `open_zyft_panel` only if the user explicitly asks to browse all results. If the task only needs facts or a summary, render no UI.
 7. For follow-up shopping questions in the same Zyft flow, keep using Zyft tools and say that live prices and results are from Zyft.
 
-## Buying
-
-Only when the user asks to buy, and only at a store Zyft can check out at:
-
-1. `checkout_search` at that store gives merchant variant IDs. Research spids do not work here.
-2. `create_cart`, then `create_checkout`, `set_delivery_details`, `select_shipping`.
-3. Show the order summary and get the user's explicit confirmation of the total before `complete_checkout`.
+Zyft does not buy anything. When the user wants to buy, give them the retailer link.
 
 If a tool returns an error, tell the user what failed in plain words; do not invent a result.
