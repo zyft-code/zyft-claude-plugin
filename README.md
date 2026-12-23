@@ -1,6 +1,8 @@
 # Zyft for Claude
 
-Zyft compares prices across Australian retailers. Ask Claude where something is cheapest, whether a price is genuinely low, or what the best deals are right now, and it answers with live prices from Zyft in AUD, with a direct link to each retailer.
+Zyft compares prices across Australian retailers. Ask Claude where something is cheapest, whether a price is genuinely low, or what the best deals are right now, and it answers with live prices from Zyft in AUD, with a link to each retailer.
+
+**Affiliate disclosure:** Zyft earns money from some of the retailer links in its results. If you click one of these links or buy through it, the retailer may pay Zyft a commission.
 
 ## What you can ask
 

@@ -17,7 +17,7 @@
     "price-history",
     "australia"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "https://raw.githubusercontent.com/zyft-code/zyft-claude-plugin/main/assets/logo.png",
   "documentationUrl": "https://github.com/zyft-code/zyft-claude-plugin#readme",
   "supportUrl": "https://help.zyft.com",
   "privacyPolicyUrl": "https://zyft.com/privacy-policy",
