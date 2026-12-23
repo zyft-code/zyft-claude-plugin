@@ -27,7 +27,7 @@ Zyft compares prices across Australian retailers. Ask Claude where something is 
 
 ## Data the plugin sends
 
-- **Searches and product questions** go to Zyft's server at `mcp.zyft.com`: the search terms and product IDs Claude passes to each tool. Zyft logs each tool call (the tool, its arguments and its result) to run and improve the service. You don't need a Zyft account. Without one, the plugin sends no name, email or other account details. If you sign in to Zyft when Claude connects, each logged call also records your Zyft account ID and email.
+- **Searches and product questions** go to Zyft's server at `mcp.zyft.com`: the search terms and product IDs Claude passes to each tool. Zyft logs each tool call (the tool, its arguments and its result) to run and improve the service. You don't need a Zyft account. Without one, the plugin sends no name, email or other account details. If you sign in to Zyft when Claude connects.
 - Zyft fetches product, price and stock data from retailers on its own servers. The plugin doesn't contact retailers from your machine, and nothing is bought on your behalf.
 
 See Zyft's [privacy policy](https://zyft.com/privacy-policy) and [terms](https://zyft.com/terms-conditions).
