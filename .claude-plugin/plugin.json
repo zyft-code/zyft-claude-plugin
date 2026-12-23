@@ -1,6 +1,6 @@
 {
   "name": "zyft",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "displayName": "Zyft",
   "description": "Search products across Australian retailers, compare prices, find deals and check price history with Zyft.",
   "author": {
@@ -17,7 +17,7 @@
     "price-history",
     "australia"
   ],
-  "icon": "https://raw.githubusercontent.com/zyft-code/zyft-claude-plugin/main/assets/logo.png",
+  "icon": "./assets/logo.png",
   "documentationUrl": "https://github.com/zyft-code/zyft-claude-plugin#readme",
   "supportUrl": "https://help.zyft.com",
   "privacyPolicyUrl": "https://zyft.com/privacy-policy",
